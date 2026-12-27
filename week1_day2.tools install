@@ -1,0 +1,48 @@
+# Day 2 – Tool Setup and Lab Safety
+
+## Objective
+To verify the required software tools and understand basic computer lab safety rules.
+
+## Tools Used
+1. Python
+2. Visual Studio Code
+3. Git
+4. Jupyter Notebook
+5. Command Prompt
+
+## Activities Completed
+- Verified Python installation.
+- Checked VS Code installation.
+- Verified Git version.
+- Checked Jupyter Notebook.
+- Practised a simple Python program.
+- Learned basic computer lab safety rules.
+
+## Python Program
+
+```python
+print("Welcome to ThingQbator Program")
+print("Day 2 - Tool Setup")
+print("Learning Emerging Technologies")
+```
+
+## Output
+
+```text
+Welcome to ThingQbator Program
+Day 2 - Tool Setup
+Learning Emerging Technologies
+```
+
+## Lab Safety Rules
+1. Handle computer equipment carefully.
+2. Keep the workspace clean.
+3. Do not download unknown software.
+4. Use strong passwords.
+5. Do not share personal information.
+6. Follow electrical safety rules.
+7. Shut down the computer properly.
+8. Keep software updated.
+
+## Learning Outcome
+I learned to verify software tools, run a simple Python program, and follow basic computer lab safety rules.
