@@ -1,0 +1,33 @@
+# Day 4 – Command Line and File Navigation
+
+## Objective
+To learn basic command-line operations and practise file and folder navigation using Windows Command Prompt.
+
+## Commands Practised
+
+| Command | Purpose |
+|---|---|
+| dir | Displays files and folders |
+| cd | Changes directory |
+| cd .. | Moves to parent directory |
+| mkdir | Creates a new folder |
+| cls | Clears the screen |
+| echo | Displays text |
+| type | Displays file contents |
+
+## Activities Completed
+- Opened Windows Command Prompt.
+- Practised basic CMD commands.
+- Created a new folder.
+- Created a text file.
+- Displayed file contents.
+- Practised directory navigation.
+
+## Practical Output
+
+```text
+Welcome to ThingQbator
+```
+
+## Learning Outcome
+I learned basic command-line commands, file creation, folder management, and directory navigation using Windows Command Prompt.
