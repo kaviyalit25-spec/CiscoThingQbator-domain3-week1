@@ -1,0 +1,41 @@
+# Day 3 – Computer Hardware, Operating System and File Basics
+
+## Objective
+To understand computer hardware components, operating systems, and basic file management.
+
+## Topics Covered
+
+### 1. Computer Hardware
+- CPU – Processes instructions.
+- RAM – Stores temporary data.
+- ROM – Stores permanent instructions.
+- Keyboard – Input device.
+- Monitor – Output device.
+- Hard Disk – Stores data.
+
+### 2. Operating System
+An operating system manages computer hardware and software resources.
+
+Examples:
+- Windows
+- Linux
+- macOS
+- Android
+
+### 3. File Management
+- Files store information.
+- Folders organize files.
+- File extensions identify file types.
+
+Examples:
+- .py
+- .txt
+- .jpg
+- .pdf
+
+## Practical Exercise
+
+Created and executed a simple Python program to display computer hardware, operating systems, and file management information.
+
+## Learning Outcome
+I learned about computer hardware components, operating systems, and file management. I also practised a simple Python program to improve my basic computing skills.
